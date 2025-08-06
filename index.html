@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahkota DP</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <a href="kasirmahkotadp.html">Home</a>
+      <a href="#orderList">Menu</a>
+      <a href="pembayaran.html">Pembayaran</a>
+      <a href="riwayat_pemesanan_mahkota.html">Riwayat</a>
+    </nav>
+
+    <div class="container">
+      <header>
+        <img src="Mahkota.png" class="logo" alt=".logo" />
+      </header>
+
+      <section class="order-info">
+        <input type="text" placeholder="Atas Nama" />
+        <textarea placeholder="Catatan Ukuran"></textarea>
+        <input type="text" id="noTelepon" placeholder="Nomor Telepon" />
+      </section>
+
+      <section class=".order-list" id="orderList"></section>
+
+      <footer>
+  <div class="summary">
+    <span>Total Item: <strong id="totalItems">0</strong></span>
+    <span>Total Harga: <strong id="totalPrice">Rp 0</strong></span>
+  </div>
+
+      <!-- Ringkasan Pesanan -->
+      <div class="review-section">
+      <h4>Rincian Pesanan</h4>
+      <ul id="reviewList"></ul>
+        </div>
+        <button onclick="checkout()">Pesan Sekarang</button>
+        </button>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

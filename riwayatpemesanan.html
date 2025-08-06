@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Riwayat Pemesanan</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <a href="index.html">Home</a>
+      <a href="index.html#orderList">Menu</a>
+      <a href="pembayaran.html">Pembayaran</a>
+      <a href="riwayatpemesanan.html">Riwayat</a>
+    </nav>
+
+    <div class="container">
+      <h2 class=".textarea">Riwayat Pemesanan</h2>
+      <div id="historyList"></div>
+      <button onclick="exportToPDF()">Export PDF</button>
+      <button onclick="window.location.href='kasirmahkotadp.html'">
+        ← Kembali ke Menu
+      </button>
+    </div>
+
+    <script>
+      function showHistory() {
+        const list = document.getElementById("historyList");
+        const history = JSON.parse(localStorage.getItem("history") || "[]");
+
+        if (history.length === 0) {
+          list.innerHTML = "<p>Belum ada riwayat pemesanan.</p>";
+          return;
+        }
+
+        list.innerHTML = history
+          .map(
+            (order, i) => `
+        <div class="history-card">
+          <p><strong>${order.nama}</strong></p>
+          <p>Nomor Telepon: ${order.noTelepon || "-"}</p>
+          <p>Catatan Ukuran: ${order.catatanukuran || "-"}</p>
+          <p>Waktu: ${order.waktu}</p>
+          <p>File Desain: ${order.file || "-"}</p>
+          <p>Total Item: ${
+            order.totalItems
+          } | Total Harga: Rp ${order.totalPrice.toLocaleString()}</p>
+          <details>
+            <summary>Detail Pesanan</summary>
+            <ul>
+              ${order.items
+                .map((item) => {
+                  const ukuran = item.isBySize
+                    ? ` (${item.panjang}m × ${item.lebar}m)`
+                    : "";
+                  return `<li>${item.name} x ${item.qty}${ukuran}</li>`;
+                })
+                .join("")}
+            </ul>
+            <p>Subtotal: Rp ${order.totalPrice.toLocaleString()}</p>
+          </details>
+        </div>
+      `
+          )
+          .join("");
+      }
+
+      function exportToPDF() {
+        const element = document.getElementById("historyList");
+        if (!element || element.innerText.trim() === "") {
+          alert("Tidak ada data untuk diekspor.");
+          return;
+        }
+
+        const opt = {
+          margin: 0.5,
+          filename: "riwayat_pemesanan_mahkota.pdf",
+          image: { type: "jpeg", quality: 0.98 },
+          html2canvas: { scale: 2 },
+          jsPDF: { unit: "cm", format: "a4", orientation: "portrait" },
+        };
+
+        html2pdf()
+          .set(opt)
+          .from(element)
+          .save()
+          .then(() => {
+            localStorage.removeItem("history");
+            showHistory();
+          });
+      }
+
+      document.addEventListener("DOMContentLoaded", showHistory);
+    </script>
+  </body>
+</html>

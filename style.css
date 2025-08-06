@@ -1,0 +1,338 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background: #fff;
+}
+
+.container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 20px;
+  background-image: url("MahkotaDp.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: sans-serif;
+  position: relative;
+}
+
+.logo {
+  width: 25%;
+  height: 25%;
+  display: flex;
+  margin: 20px auto;
+  border-radius: 100px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-self: unset;
+  padding: 20px;
+  background: #ff0000;
+  background: linear-gradient(90deg, #ff0000 10%, #000000 80%);
+  background: -webkit-linear-gradient(90deg, #ff0000 10%, #080505 80%);
+  background: -moz-linear-gradient(90deg, #ff0000 10%, #000000 80%);
+  box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.05);
+  -webkit-box-shadow: 0 5px 10px 0px rgba(0, 0, 0, 0.05);
+  -moz-box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.05);
+  border-radius: 20px 20px 0 0;
+}
+
+.order-info {
+  padding: 10px;
+  background: #ffeedf;
+  box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.1);
+  -webkit-box-shadow: 0 5px 10px 0px rgba(0, 0, 0, 0.1);
+  -moz-box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.1);
+}
+
+.order-info input,
+.order-info textarea {
+  width: 96.5%;
+  padding: 4px;
+  margin: 5px;
+  border-radius: 4px;
+  box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.05);
+  -webkit-box-shadow: 0 5px 10px 0px rgba(0, 0, 0, 0.05);
+  -moz-box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.05);
+}
+
+.order-card {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 5px solid #ffffff;
+  box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.05);
+  -webkit-box-shadow: 0 5px 10px 0px rgba(0, 0, 0, 0.05);
+  -moz-box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.05);
+  margin-bottom: 15px;
+}
+
+.orderlist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: #ffffff;
+}
+
+.order-card img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  margin-right: 10px;
+}
+
+.order-card .info {
+  flex: 10;
+}
+
+.order-card .qty {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.qty button {
+  background: #000000;
+  color: white;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 5px;
+  margin: 10px;
+}
+
+footer {
+  padding: 10px;
+  background: #ffeedf;
+  position: sticky;
+  bottom: 0;
+  border-radius: 8px;
+  box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.05);
+  -webkit-box-shadow: 0 5px 10px 0px rgba(0, 0, 0, 0.05);
+  -moz-box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.05);
+}
+
+footer .summary {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2px;
+}
+
+footer button {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0;
+  background: hwb(128 63% 2%);
+  color: black;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.05);
+  -webkit-box-shadow: 0 5px 10px 0px rgba(0, 0, 0, 0.05);
+  -moz-box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.05);
+}
+
+.history {
+  padding: 10px;
+  background: #f8f8f8;
+  margin: 20px 10px;
+  border-radius: 8px;
+}
+
+.history-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+}
+
+.history button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  background: #d3f9d8;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.input-ukuran {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 8px 0;
+  flex-wrap: wrap;
+}
+
+.input-ukuran label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.input-ukuran input {
+  width: 80px;
+  padding: 4px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #ffffff;
+}
+
+.review-section {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 5px;
+  border-radius: 10px;
+  margin: 5px 0;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.review-section h4 {
+  margin: 0 0 8px;
+  padding: 0 0 10px;
+  font-size: 15px;
+  color: #000;
+}
+
+#reviewList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: #000;
+  font-size: 14px;
+}
+
+#reviewList li {
+  padding: 4px 0;
+  border-bottom: 1px dashed #aaa;
+}
+
+.order-card {
+  display: flex;
+  align-items: center;
+  padding: 20px; /* ditambah dari 15px */
+  margin-bottom: 20px; /* lebih renggang antar item */
+  border-bottom: 5px solid #ffffff;
+  box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.05);
+  background-color: rgba(
+    255,
+    255,
+    255,
+    0.1
+  ); /* opsional jika ingin latar semi-transparan */
+  border-radius: 12px; /* tambahan untuk tampil lebih lembut */
+}
+
+.order-card .info {
+  flex: 10;
+  line-height: 1.6; /* memberi spasi antar baris dalam teks */
+  font-size: 16px; /* opsional untuk memperbesar teks */
+  color: white; /* pastikan terlihat di background gambar */
+}
+
+/* Tambahan untuk halaman riwayat.html */
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  background-image: url("MahkotaDp.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  position: relative;
+  color: #ffffff;
+}
+
+.history-card {
+  background: #aa00ff;
+  background: linear-gradient(
+    90deg,
+    rgba(170, 0, 255, 1) 0%,
+    rgba(183, 82, 255, 1) 40%,
+    rgba(0, 212, 255, 1) 100%
+  );
+  border: 1px solid #000000;
+  border-radius: 15px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s ease;
+}
+
+.history-card:hover {
+  transform: scale(1.01);
+}
+
+button {
+  background: hwb(128 63% 2%);
+  color: black;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 10px 5px 0 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #d1f3f8;
+}
+
+details summary {
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background: #bf0000;
+  background: linear-gradient(
+    0deg,
+    rgba(191, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 1) 100%
+  );
+  padding: 5px 0;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  flex-wrap: wrap;
+}
+
+.navbar a {
+  color: #ffffff;
+  text-decoration: none;
+  font-family: "Times New Roman", Times, serif;
+  padding: 8px 30px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+  font-size: 18px;
+}
+
+.navbar a:hover {
+  background: rgba(255, 255, 255, 0.153);
+}
+
+/* ✅ Responsif: layar kecil */
+
+@media screen and (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .navbar a {
+    width: 90%;
+    text-align: center;
+  }
+}
